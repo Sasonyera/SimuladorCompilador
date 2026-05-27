@@ -1,16 +1,16 @@
-# 📚 SIMULADOR DE COMPILADOR MINILANG
+#  SIMULADOR DE COMPILADOR MINILANG
 
-## 🎯 ¿Qué es este proyecto?
+##  ¿Qué es este proyecto?
 
 Este es un **simulador educativo de compilador** que demuestra las fases principales del proceso de compilación de manera visual e interactiva. Está diseñado para fines académicos y de exposición, permitiendo a estudiantes y profesores entender cómo funciona un compilador internamente.
 
 ---
 
-## 💻 Lenguaje que compila: **MiniLang**
+##  Lenguaje que compila: **MiniLang**
 
 El simulador procesa un **lenguaje de programación simplificado llamado MiniLang**, diseñado específicamente para demostrar conceptos de compiladores de forma clara y didáctica.
 
-### ✅ Operaciones Soportadas:
+###  Operaciones Soportadas:
 
 #### 1. **Operaciones Algebraicas**
 ```minilang
@@ -63,7 +63,7 @@ x == y              // Igual a
 x != y              // Diferente de
 ```
 
-### 📝 Ejemplo Completo de Código MiniLang:
+###  Ejemplo Completo de Código MiniLang:
 
 ```minilang
 let x = 5;
@@ -84,12 +84,12 @@ while (x > 0) {
 }
 ```
 
-### ⚠️ IMPORTANTE:
+###  IMPORTANTE:
 **MiniLang NO es JavaScript, Java, Python ni C**. Es un lenguaje creado específicamente para este simulador educativo con sintaxis simple y clara, diseñado para facilitar la comprensión del proceso de compilación.
 
 ---
 
-## 🛠️ Tecnologías Utilizadas para CREAR el Simulador
+##  Tecnologías Utilizadas para CREAR el Simulador
 
 El simulador está construido con tecnologías web modernas:
 
@@ -122,9 +122,9 @@ src/
 
 ---
 
-## 🔄 Etapas del Proceso de Compilación
+##  Etapas del Proceso de Compilación
 
-### ✅ **FASE 1: ANÁLISIS LÉXICO (Lexing)** - COMPLETADO ✓
+###  **FASE 1: ANÁLISIS LÉXICO (Lexing)** - COMPLETADO ✓
 
 **¿Qué hace?**
 - Convierte el código fuente (texto plano) en una secuencia de **tokens**
@@ -149,20 +149,20 @@ Salida (Tokens):
 **Visualización:** Tabla interactiva con todos los tokens identificados
 
 **Características:**
-- ✅ Identifica números enteros
-- ✅ Identifica palabras clave (`let`, `if`, `while`, `print`)
-- ✅ Identifica identificadores de variables
-- ✅ Identifica operadores aritméticos (`+`, `-`, `*`, `/`)
-- ✅ Identifica operadores de asignación (`=`)
-- ✅ Identifica delimitadores (`;`, `(`, `)`, `{`, `}`)
-- ✅ Rastrea posición (línea y columna) de cada token
-- ⏳ Pendiente: Strings literales (`"texto"`)
-- ⏳ Pendiente: Comentarios (`//`, `/* */`)
-- ⏳ Pendiente: Operadores compuestos (`==`, `!=`, `<=`, `>=`)
+-  Identifica números enteros
+-  Identifica palabras clave (`let`, `if`, `while`, `print`)
+-  Identifica identificadores de variables
+-  Identifica operadores aritméticos (`+`, `-`, `*`, `/`)
+-  Identifica operadores de asignación (`=`)
+-  Identifica delimitadores (`;`, `(`, `)`, `{`, `}`)
+-  Rastrea posición (línea y columna) de cada token
+-  Pendiente: Strings literales (`"texto"`)
+-  Pendiente: Comentarios (`//`, `/* */`)
+-  Pendiente: Operadores compuestos (`==`, `!=`, `<=`, `>=`)
 
 ---
 
-### ✅ **FASE 2: ANÁLISIS SINTÁCTICO (Parsing)** - COMPLETADO ✓
+###  **FASE 2: ANÁLISIS SINTÁCTICO (Parsing)** - COMPLETADO ✓
 
 **¿Qué hace?**
 - Verifica que la estructura del código sea correcta según la gramática
@@ -188,18 +188,18 @@ Variable(x)      ArithmeticOperator(+)
 - Botón "Ver Completo" para ver JSON del AST
 
 **Características:**
-- ✅ Parsea declaraciones de variables
-- ✅ Parsea asignaciones
-- ✅ Parsea expresiones aritméticas con precedencia correcta
-- ✅ Parsea condicionales `if/else`
-- ✅ Parsea bucles `while`
-- ✅ Parsea llamadas a `print()`
-- ✅ Manejo de errores con recuperación
-- ✅ Genera mensajes de error descriptivos
+-  Parsea declaraciones de variables
+-  Parsea asignaciones
+-  Parsea expresiones aritméticas con precedencia correcta
+-  Parsea condicionales `if/else`
+-  Parsea bucles `while`
+-  Parsea llamadas a `print()`
+-  Manejo de errores con recuperación
+-  Genera mensajes de error descriptivos
 
 ---
 
-### ✅ **FASE 3: TABLA DE SÍMBOLOS** - COMPLETADO ✓
+###  **FASE 3: TABLA DE SÍMBOLOS** - COMPLETADO 
 
 **¿Qué hace?**
 - Rastrea todas las **variables declaradas** en el programa
@@ -213,7 +213,7 @@ Variable(x)      ArithmeticOperator(+)
 Entrada:
 let x = 5;
 let y = 10;
-sum = x + y;    // ⚠️ sum no declarada
+sum = x + y;    //  sum no declarada
 
 Tabla de Símbolos:
 ┌────────┬────────┬────────┬──────────────┬───────┬─────────┐
@@ -224,23 +224,23 @@ Tabla de Símbolos:
 └────────┴────────┴────────┴──────────────┴───────┴─────────┘
 
 Errores:
-⚠️ Variable 'sum' usada sin declarar en línea 3
+ Variable 'sum' usada sin declarar en línea 3
 ```
 
 **Visualización:** Tabla con todas las variables declaradas
 
 **Características:**
-- ✅ Registra variables declaradas con `let`
-- ✅ Detecta variables usadas sin declarar
-- ✅ Detecta redeclaraciones
-- ✅ Rastrea si una variable está inicializada
-- ✅ Almacena posición de declaración
-- ⏳ Pendiente: Soporte para múltiples scopes (funciones)
-- ⏳ Pendiente: Validación de scope (variables locales vs globales)
+-  Registra variables declaradas con `let`
+-  Detecta variables usadas sin declarar
+-  Detecta redeclaraciones
+-  Rastrea si una variable está inicializada
+-  Almacena posición de declaración
+-  Pendiente: Soporte para múltiples scopes (funciones)
+-  Pendiente: Validación de scope (variables locales vs globales)
 
 ---
 
-### ⏳ **FASE 4: ANÁLISIS SEMÁNTICO (Type Checking)** - PENDIENTE
+###  **FASE 4: ANÁLISIS SEMÁNTICO (Type Checking)** - PENDIENTE
 
 **¿Qué hace?**
 - Valida que las operaciones tengan sentido según los tipos de datos
@@ -256,14 +256,14 @@ let z = x + y;    // ❌ ERROR: No se puede sumar number + string
 **Estado:** Por implementar
 
 **Características planeadas:**
-- ⏳ Inferencia de tipos de variables
-- ⏳ Validación de operaciones entre tipos compatibles
-- ⏳ Detección de conversiones implícitas inválidas
-- ⏳ Mensajes de error claros sobre conflictos de tipos
+-  Inferencia de tipos de variables
+-  Validación de operaciones entre tipos compatibles
+-  Detección de conversiones implícitas inválidas
+-  Mensajes de error claros sobre conflictos de tipos
 
 ---
 
-### ⏳ **FASE 5: GENERACIÓN DE CÓDIGO / EJECUCIÓN** - PENDIENTE
+###  **FASE 5: GENERACIÓN DE CÓDIGO / EJECUCIÓN** - PENDIENTE
 
 **¿Qué hace?**
 - Ejecuta el código interpretando el AST
@@ -282,17 +282,17 @@ Salida:
 **Estado:** Por implementar
 
 **Características planeadas:**
-- ⏳ Evaluador/intérprete de expresiones aritméticas
-- ⏳ Ejecución de condicionales `if/else`
-- ⏳ Ejecución de bucles `while`
-- ⏳ Implementación funcional de `print()`
-- ⏳ Consola de salida interactiva
+-  Evaluador/intérprete de expresiones aritméticas
+-  Ejecución de condicionales `if/else`
+-  Ejecución de bucles `while`
+-  Implementación funcional de `print()`
+-  Consola de salida interactiva
 
 ---
 
-## 📊 Características Visuales del Simulador
+##  Características Visuales del Simulador
 
-### 🎨 **1. Pipeline Interactivo**
+###  **1. Pipeline Interactivo**
 
 Muestra visualmente las 5 etapas del compilador con indicadores de progreso:
 
@@ -303,17 +303,17 @@ Muestra visualmente las 5 etapas del compilador con indicadores de progreso:
  Lexing     Parsing     Símbolos      Tipos      Respuesta
 ```
 
-### 📑 **2. Pestañas de Resultados**
+###  **2. Pestañas de Resultados**
 
 | Pestaña | Contenido | Estado |
 |---------|-----------|--------|
-| **Tokens** | Tabla detallada del análisis léxico | ✅ Funcional |
-| **AST** | Árbol visual interactivo con zoom | ✅ Funcional |
-| **Símbolos** | Tabla de variables declaradas | ✅ Funcional |
-| **Tipos** | Información de análisis de tipos | ⏳ Pendiente |
-| **Respuesta** | Salida de la ejecución del programa | ⏳ Pendiente |
+| **Tokens** | Tabla detallada del análisis léxico |  Funcional |
+| **AST** | Árbol visual interactivo con zoom |  Funcional |
+| **Símbolos** | Tabla de variables declaradas |  Funcional |
+| **Tipos** | Información de análisis de tipos |  Pendiente |
+| **Respuesta** | Salida de la ejecución del programa | Pendiente |
 
-### 🎯 **3. Editor de Código**
+### **3. Editor de Código**
 
 - Números de línea
 - Resaltado de sintaxis básico
@@ -322,7 +322,7 @@ Muestra visualmente las 5 etapas del compilador con indicadores de progreso:
 - Modo Detective (resaltado de errores)
 - Modo oscuro/claro
 
-### 🎨 **4. Visualización del AST**
+### **4. Visualización del AST**
 
 - Nodos coloreados por tipo:
   - 🟣 Variables (morado)
@@ -367,7 +367,7 @@ Este simulador permite a estudiantes y profesores:
 
 ### Funcionalidades Implementadas:
 
-#### ✅ Completadas:
+####  Completadas:
 - [x] Análisis léxico completo
 - [x] Tabla de tokens con información detallada
 - [x] Análisis sintáctico con gramática completa
@@ -382,12 +382,12 @@ Este simulador permite a estudiantes y profesores:
 - [x] Modo oscuro/claro
 - [x] Ejemplos precargados
 
-#### ⏳ En Progreso:
+####  En Progreso:
 - [ ] Arreglar visualización de "Inicializada" en tabla de símbolos
 - [ ] Mejorar mensajes de error
 - [ ] Agregar más operadores (==, !=, <=, >=)
 
-#### 📋 Pendientes:
+####  Pendientes:
 - [ ] Análisis de tipos básico
 - [ ] Evaluador/intérprete para ejecutar código
 - [ ] Implementación de `print()` funcional
@@ -404,11 +404,11 @@ Este simulador permite a estudiantes y profesores:
 
 ### Para la Exposición:
 
-1. **✅ CRÍTICO:** Arreglar visualización de "Inicializada" (texto en blanco)
-2. **⏳ IMPORTANTE:** Implementar análisis de tipos básico
-3. **⏳ IMPORTANTE:** Crear evaluador para ejecutar código simple
-4. **⏳ IMPORTANTE:** Mostrar salida en pestaña "Respuesta"
-5. **⏳ DESEABLE:** Mejorar mensajes de error
+1. ** CRÍTICO:** Arreglar visualización de "Inicializada" (texto en blanco)
+2. ** IMPORTANTE:** Implementar análisis de tipos básico
+3. ** IMPORTANTE:** Crear evaluador para ejecutar código simple
+4. ** IMPORTANTE:** Mostrar salida en pestaña "Respuesta"
+5. ** DESEABLE:** Mejorar mensajes de error
 
 ### Mejoras Futuras:
 
@@ -421,7 +421,7 @@ Este simulador permite a estudiantes y profesores:
 
 ---
 
-## 📖 Cómo Usar el Simulador
+##  Cómo Usar el Simulador
 
 ### 1. Escribir Código
 ```minilang
@@ -442,7 +442,7 @@ print(x + y);
 
 ---
 
-## 🎯 Conceptos de Compiladores Demostrados
+##  Conceptos de Compiladores Demostrados
 
 ### 1. **Análisis Léxico**
 - Tokenización
@@ -489,7 +489,7 @@ print(x + y);
 
 ---
 
-## 🙏 Créditos y Referencias
+##  Créditos y Referencias
 
 ### Inspiración:
 - Compiladores: Principios, Técnicas y Herramientas (Libro del Dragón)
@@ -505,14 +505,7 @@ print(x + y);
 
 ---
 
-## 📧 Contacto y Soporte
-
-**Proyecto Educativo** - Simulador de Compilador MiniLang
-
-**Propósito:** Demostración académica de conceptos de compiladores
-
 **Fecha:** Noviembre 2025
 
 ---
 
-**¡Explora, aprende y experimenta con el proceso de compilación!** 🚀📚
